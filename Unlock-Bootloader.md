@@ -6,10 +6,12 @@ Now, enable OEM unlock and USB debugging in developer options on your device (Se
 
 From here, plug in your device to your computer. A prompt will appear on the device asking if you'd like to give access to the device over ADB to your computer. You must allow it to do so. If you accidentally do not, just toggle the USB debugging option off then back on.
 
-Things are very simple from this point on. Open a terminal and then run
+Things are very simple from this point on. Open a terminal and then run:
+
 `adb reboot bootloader`
 
-Give it a second, and once you notice your device is in the bootloader, run the final command
+Give it a second, and once you notice your device is in the bootloader, run the final command:
+
 `fastboot flashing unlock`
 
 Use the volume keys to select the option to unlock the device and tap power to confirm.
